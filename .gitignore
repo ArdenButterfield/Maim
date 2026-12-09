@@ -58,6 +58,7 @@ lib/lame/**/*.Po
 lib/lame/**/*.Plo
 lib/lame/**/*.deps
 lib/lame/config.h
+lib/lame/libmp3lame/config.h
 lib/lame/config.log
 lib/lame/config.status
 lib/lame/libtool

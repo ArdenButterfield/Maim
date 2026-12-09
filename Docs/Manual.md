@@ -26,7 +26,7 @@ it fresh with butter and honey... or make the baker watch as you turn it into a 
 
 This panel controls the encoder settings, to get the full gamut of realistic MP3 encoding sounds.
 
-### Blade Encoder / Lame Encoder
+### Blade Encoder / Lame Encoder / 
 
 MAIM uses two MP3 encoders, each with a distinctive tone.
 
